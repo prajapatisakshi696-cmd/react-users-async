@@ -1,0 +1,44 @@
+.container {
+    width: 500px;
+    margin: 0 auto;
+    text-align: center;
+    padding: 20px
+}
+
+.btn {
+    background: #4b7bec;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    margin-bottom: 20px;
+}
+
+.btn:hover {
+    background: #3867d6;
+}
+
+.user-list {
+    list-style-type: none;
+    padding: 0;
+}
+
+.user-card {
+    background: #f1f2f6;
+    margin: 10px 0;
+    padding: 15px;
+    border-radius: 10px;
+    text-align: left;
+    border-left: 5px solid #4b7bec;
+}
+
+.loading {
+    font-size: 18px;
+    color: orange;
+}   
+
+.error {
+    font-size: 18px;
+    color: red;
+}
